@@ -1,4 +1,4 @@
-# Nyx-ERT: a branch of Nyx maintained by Eric Tittley. #
+# Nyx-ERT: Nyx fork maintained by Eric Tittley #
 
 ## Primary Goal #
 Complement work done with Enzo.
