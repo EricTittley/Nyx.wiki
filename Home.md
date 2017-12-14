@@ -13,13 +13,17 @@ See https://bitbucket.org/eric_tittley/enzo-sidm
 ### Download #
 
 Download AMReX
+
 `git clone https://github.com/AMReX-Codes/amrex.git`
 
 Download Eric Tittley's fork of Nyx
+
 `git clone https://github.com/EricTittley/Nyx.git`
 
 Switch Nyx branch to Viscosity
+
 `cd Nyx`
+
 `git checkout Viscosity`
 
 ### Build #
