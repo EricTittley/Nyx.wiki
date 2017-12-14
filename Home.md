@@ -31,5 +31,8 @@ Switch Nyx branch to Viscosity
 
 `make`
 
+If the build fails, examine where it failed and edit `Make.defs` appropriately. There is a link to is called `EDIT_Make.defs`.
+
+
 
 ## Usage #
