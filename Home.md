@@ -51,5 +51,8 @@ In a **separate** directory, get `Cosmology.in`, `inputs`, and the IC files.
 
 `wget http://www.roe.ac.uk/~ert/DataFiles/Nyx/ICs/Cosmological/064Mpc/OmegaB=OmegaM/0128.tar.bz2`
 
+`tar xjf 0128.tar.bz2`
+
 The ICs are `InitialGasGrid` and `InitialParticles.bin`. The first is a directory (don't ask me why. It's a AMReX thing.).
 
+You should be able to guess from the directory tree that the volume is (64 Mpc)^3 divided into 128^3 grid cells. The cosmology is to model DM as a fluid, which is done by making all the matter be a fluid. Hence, what is normally gas (baryons) is gas+DM so "\Omega_B" is actually "\Omega_M".  Otherwise, the cosmology is bog standard \Lambda CDM with h=0.7.
