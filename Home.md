@@ -45,8 +45,6 @@ Set the viscosity parameters `eta` (shear) and `zeta` (bulk) and rebuild.
 
 The viscosity parameters should be made into input parameters.  This is on the TODO list.
 
-( the rest is a skeleton to be filled in )
-
 In a **separate** directory, get `Cosmology.in`, `inputs`, and the IC files.
 
 `wget http://www.roe.ac.uk/~ert/DataFiles/Nyx/ICs/Cosmological/064Mpc/OmegaB=OmegaM/0128.tar.bz2`
