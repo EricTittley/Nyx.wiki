@@ -47,5 +47,9 @@ The viscosity parameters should be made into input parameters.  This is on the T
 
 ( the rest is a skeleton to be filled in )
 
-In a separate directory, put `Cosmology.in` and `inputs` files.  The ICs are `InitialGasGrid` and `InitialParticles.bin`. The first is a directory (don't ask me why. It's a AMReX thing.). The particles are in a single file. I used symbolic links.
+In a **separate** directory, get `Cosmology.in`, `inputs`, and the IC files.
+
+`wget http://www.roe.ac.uk/~ert/DataFiles/Nyx/ICs/Cosmological/064Mpc/OmegaB=OmegaM/0128.tar.bz2`
+
+The ICs are `InitialGasGrid` and `InitialParticles.bin`. The first is a directory (don't ask me why. It's a AMReX thing.).
 
